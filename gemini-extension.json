@@ -1,0 +1,11 @@
+{
+  "name": "appscend",
+  "version": "1.0.0",
+  "description": "Publish your iOS app: fix what Apple would reject, set up App Store Connect, submit.",
+  "mcpServers": {
+    "appscend": {
+      "httpUrl": "https://api.appscend.ai/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
